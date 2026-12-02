@@ -146,7 +146,7 @@ Highlights: backward-compatibility contract between a store-reviewed extension a
 Desenvolvido por **Sentsuy** (*Sentsuy Corp*).
 
 - 🌐 [yekundream.com.br](https://yekundream.com.br/)
-- 💼 LinkedIn: `[INSERIR LINK DO SEU PERFIL]`
+- 💼 [LinkedIn: linkedin.com/in/sentsuy](https://www.linkedin.com/in/sentsuy/)
 
 ---
 
