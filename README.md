@@ -21,7 +21,7 @@ Acompanhe mangás, manhwas, animes, webtoons, séries e livros em qualquer site,
 
 </div>
 
-> 🔒 **Sobre este repositório:** é apenas uma **vitrine** do projeto. O código-fonte do site e da extensão é **privado e proprietário** (todos os direitos reservados). Aqui você encontra a visão geral do produto, a arquitetura em alto nível e as decisões de engenharia por trás dele.
+> 🔒 **Sobre este repositório:** é apenas uma **vitrine** do projeto. O código-fonte do site e da extensão é **privado e proprietário** (todos os direitos reservados). Aqui você encontra a visão geral do produto, a arquitetura em alto nível e as decisões de arquitetura e produto por trás dele. É um **projeto pessoal, desenvolvido com apoio de IA**.
 
 ---
 
@@ -93,7 +93,7 @@ flowchart LR
 
 ---
 
-## 🏗️ Decisões de engenharia
+## 🏗️ Decisões de arquitetura e produto
 
 - **Sincronização sem conflito:** estratégia *last-write-wins* com exclusão lógica (*tombstones*), que mantém site e extensão consistentes mesmo com edições simultâneas em vários dispositivos.
 - **Contrato de compatibilidade entre as duas peças:** como atualizar a extensão passa por revisão da loja, o site só evolui de forma aditiva e retrocompatível com a versão publicada.
@@ -133,17 +133,19 @@ flowchart LR
 
 ## 🌎 In English (for recruiters)
 
-**Yekun Dream** is a two-part product I designed and built end to end: a **Next.js 15 / TypeScript web platform** (catalog, cloud library, community) and a **Manifest V3 Chrome extension** that tracks reading and streaming progress across any website. Both share a **Supabase/PostgreSQL** backend with row-level security, unified authentication (Google OAuth 2.0 + PKCE), conflict-free sync (last-write-wins with tombstones), optional client-side end-to-end encryption, and an **AI-assisted catalog curation pipeline** (Google Gemini with structured outputs).
+**Yekun Dream** is a personal project I conceived, directed and shipped to production: a Next.js web platform and a Chrome extension (Manifest V3) sharing a Supabase backend. I built it combining **AI-assisted development** (Claude, Codex, Gemini and others) with hand-written code, which let me go from idea to a published product while learning modern web architecture. My day job is **technical support for telephony (Asterisk/PABX, VoIP)**, and this is where I practice automation and software development on my own.
 
-Highlights: backward-compatibility contract between a store-reviewed extension and a continuously deployed web app, security-hardened auth flows, automated test suites, and containerized deployment.
+Highlights: unified authentication (Google OAuth 2.0 + PKCE), conflict-free sync (last-write-wins with tombstones), optional client-side end-to-end encryption, an AI-assisted catalog curation pipeline (Google Gemini with structured outputs), a backward-compatibility contract between a store-reviewed extension and a continuously deployed web app, automated test suites and containerized deployment.
 
-> The source code is private. Happy to walk through the architecture and code in an interview.
+> The source code is private. Happy to walk through the architecture and the product decisions in a conversation.
 
 ---
 
 ## 👤 Autor
 
-Desenvolvido por **Sentsuy** (*Sentsuy Corp*).
+Projeto pessoal desenvolvido com apoio de IA (Claude, Codex, Gemini e outras), combinado com código escrito à mão. Atuo profissionalmente como **Analista de Suporte em telefonia (Asterisk/PABX)**.
+
+Criado por **Sentsuy** (*Sentsuy Corp*).
 
 - 🌐 [yekundream.com.br](https://yekundream.com.br/)
 - 💼 [LinkedIn: linkedin.com/in/sentsuy](https://www.linkedin.com/in/sentsuy/)
